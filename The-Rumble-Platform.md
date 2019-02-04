@@ -1,1 +1,1 @@
-.
+[Rumble Server](https://github.com/Bloblblobl/rumble-planning/wiki/Rumble-Server)
