@@ -15,6 +15,7 @@
     * Add avatars
 
 TODO: Make page for terminology (Kick, invite, etc.)
+
 For Client https://github.com/grpc/grpc-web
 
 ## Future Roadmap
