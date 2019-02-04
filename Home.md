@@ -15,6 +15,7 @@ The current projects are:
 * [Rumble Server 2.0](https://github.com/Bloblblobl/rumble-server/projects/1)
 * [Rumble React 2.0](https://github.com/Bloblblobl/rumble-react/projects/2)
 * [Rumble Mobile 1.0](https://github.com/Bloblblobl/rumble-mobile/projects/1)
+* Rumble Client Elm (Far Future)
 
 ### Completed Projects
 * [Rumble Server 1.0](https://github.com/Bloblblobl/rumble-server/releases/tag/1.0) ✓
