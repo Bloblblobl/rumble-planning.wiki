@@ -11,7 +11,10 @@ The current projects are:
 | [Rumble Mobile](https://github.com/Bloblblobl/rumble-planning/wiki/Rumble-Mobile)          | https://github.com/Bloblblobl/rumble-mobile        |
 
 ## Current Status
-### Active Projects
+### Active/Future Projects
+* [Rumble Server 2.0](https://github.com/Bloblblobl/rumble-server/projects/1)
+* [Rumble React 2.0](https://github.com/Bloblblobl/rumble-react/projects/2)
+* [Rumble Mobile 1.0](https://github.com/Bloblblobl/rumble-mobile/projects/1)
 
 ### Completed Projects
 * [Rumble Server 1.0](https://github.com/Bloblblobl/rumble-server/releases/tag/1.0) ✓
